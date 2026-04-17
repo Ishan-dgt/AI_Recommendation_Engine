@@ -1,0 +1,10 @@
+{
+  "total_products": 50,
+  "total_users": 500,
+  "total_interactions": 15000,
+  "total_ratings": 1200,
+  "purchase_rate": 8.0,
+  "categories": 5,
+  "avg_rating": 4.559,
+  "date_range_days": 365
+}

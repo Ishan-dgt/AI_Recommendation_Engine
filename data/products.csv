@@ -1,0 +1,51 @@
+product_id,product_name,category,description,price,avg_rating,stock,brand,tags
+1001,Sony WH-1000XM5 Headphones,Electronics,Premium noise-cancelling wireless headphones with exceptional audio quality and 30-hour battery life,349.99,4.7,347,Sony,electronics sony wh-1000xm5 headphones
+1002,Samsung Galaxy Tab S9,Electronics,High-performance Android tablet with AMOLED display and S-Pen for creative work,799.99,4.5,77,Samsung,electronics samsung galaxy tab s9
+1003,Apple AirPods Pro 2nd Gen,Electronics,Advanced active noise cancellation earbuds with spatial audio and adaptive transparency,249.99,4.8,32,Apple,electronics apple airpods pro 2nd gen
+1004,Logitech MX Master 3S Mouse,Electronics,Ergonomic wireless mouse with precision scrolling and multi-device support,99.99,4.6,399,Logitech,electronics logitech mx master 3s mouse
+1005,Dell UltraSharp 27 Monitor,Electronics,4K USB-C monitor with factory-calibrated colors for professional designers,599.99,4.4,160,Dell,electronics dell ultrasharp 27 monitor
+1006,Razer BlackWidow V4 Keyboard,Electronics,Mechanical gaming keyboard with customizable RGB and tactile switches,139.99,4.3,145,Razer,electronics razer blackwidow v4 keyboard
+1007,GoPro Hero 12 Black,Electronics,Waterproof action camera with 5.3K video and HyperSmooth 6.0 stabilization,399.99,4.5,134,GoPro,electronics gopro hero 12 black
+1008,Kindle Paperwhite 2023,Electronics,Glare-free e-reader with 300 ppi display and 12-week battery life,139.99,4.8,91,Kindle,electronics kindle paperwhite 2023
+1009,TP-Link Deco XE75 Router,Electronics,WiFi 6E mesh router covering 5500 sq ft with ultra-fast tri-band connectivity,299.99,4.4,397,TP-Link,electronics tp-link deco xe75 router
+1010,Anker PowerCore 26800 Bank,Electronics,High-capacity portable charger with 65W Power Delivery for laptops and phones,65.99,4.6,72,Anker,electronics anker powercore 26800 bank
+1011,Atomic Habits by James Clear,Books,Proven framework for building good habits and breaking bad ones with tiny changes,16.99,4.9,366,Atomic,books atomic habits by james clear
+1012,Zero to One by Peter Thiel,Books,Notes on startups and how to build the future with contrarian thinking,14.99,4.5,399,Zero,books zero to one by peter thiel
+1013,Deep Work by Cal Newport,Books,Rules for focused success in a distracted world using deliberate practice,15.99,4.6,476,Deep,books deep work by cal newport
+1014,Thinking Fast and Slow,Books,Daniel Kahneman explores the two systems that drive the way we think,17.99,4.7,299,Thinking,books thinking fast and slow
+1015,The Lean Startup by Eric Ries,Books,How entrepreneurs use continuous innovation to create successful businesses,13.99,4.4,64,The,books the lean startup by eric ries
+1016,Sapiens by Yuval Harari,Books,A brief history of humankind from Stone Age to the digital age,16.99,4.8,322,Sapiens,books sapiens by yuval harari
+1017,Python Crash Course 3rd Ed,Books,Hands-on introduction to programming with projects in data and web development,39.99,4.8,236,Python,books python crash course 3rd ed
+1018,Designing Data-Intensive Apps,Books,Principles behind reliable scalable and maintainable distributed systems,54.99,4.9,36,Designing,books designing data-intensive apps
+1019,The Psychology of Money,Books,Timeless lessons on wealth greed and happiness by Morgan Housel,18.99,4.8,35,The,books the psychology of money
+1020,The Pragmatic Programmer,Books,Your journey to mastery of software craftsmanship and professional development,49.99,4.7,67,The,books the pragmatic programmer
+1021,Nike Air Max 270 Sneakers,Clothing,Lifestyle sneakers with the largest Max Air unit for all-day comfort,150.0,4.4,131,Nike,clothing nike air max 270 sneakers
+1022,Levi's 511 Slim Jeans,Clothing,Classic slim-fit jeans with stretch fabric for comfort and modern style,69.99,4.5,139,Levi's,clothing levi's 511 slim jeans
+1023,The North Face Resolve Jacket,Clothing,Waterproof packable jacket with sealed seams for rainy weather protection,149.99,4.6,278,The,clothing the north face resolve jacket
+1024,Uniqlo Ultralight Down Jacket,Clothing,Lightweight packable puffer jacket with 640-fill-power down insulation,99.99,4.7,328,Uniqlo,clothing uniqlo ultralight down jacket
+1025,Adidas Ultraboost 23 Running,Clothing,Premium running shoes with Boost cushioning and Primeknit upper,189.99,4.5,33,Adidas,clothing adidas ultraboost 23 running
+1026,Patagonia Better Sweater Fleece,Clothing,Classic fleece with polyester recycled from plastic bottles for warmth,139.99,4.8,307,Patagonia,clothing patagonia better sweater fleece
+1027,Ray-Ban Aviator Sunglasses,Clothing,Iconic aviator sunglasses with polarized lenses and UV400 protection,163.0,4.6,121,Ray-Ban,clothing ray-ban aviator sunglasses
+1028,Carhartt WIP Chase Hoodie,Clothing,Premium heavyweight hoodie with embroidered logo and kangaroo pocket,94.99,4.4,386,Carhartt,clothing carhartt wip chase hoodie
+1029,Columbia PFG Fishing Shirt,Clothing,Moisture-wicking UPF 50 vented fishing shirt for outdoor adventures,45.0,4.5,352,Columbia,clothing columbia pfg fishing shirt
+1030,Hanes EcoSmart T-Shirt Pack,Clothing,Comfortable cotton blend tees made with sustainably sourced materials,24.99,4.3,379,Hanes,clothing hanes ecosmart t-shirt pack
+1031,Instant Pot Duo 7-in-1,Home & Kitchen,Electric pressure cooker that replaces 7 kitchen appliances in one pot,89.99,4.7,299,Instant,home & kitchen instant pot duo 7-in-1
+1032,Vitamix 5200 Blender,Home & Kitchen,Professional-grade blender for smoothies soups and sauces with 10-year warranty,449.99,4.8,234,Vitamix,home & kitchen vitamix 5200 blender
+1033,Dyson V15 Detect Vacuum,Home & Kitchen,Laser reveals hidden dust with HEPA filtration and real-time performance display,749.99,4.6,132,Dyson,home & kitchen dyson v15 detect vacuum
+1034,Nespresso Vertuo Next Coffee,Home & Kitchen,Next-gen espresso and coffee machine with centrifusion extraction technology,199.99,4.5,249,Nespresso,home & kitchen nespresso vertuo next coffee
+1035,Lodge Cast Iron Skillet,Home & Kitchen,Pre-seasoned cast iron skillet for stovetop oven or campfire cooking,39.99,4.8,321,Lodge,home & kitchen lodge cast iron skillet
+1036,Philips Hue Starter Kit,Home & Kitchen,Smart LED lighting with 16 million colors and voice assistant compatibility,199.99,4.5,162,Philips,home & kitchen philips hue starter kit
+1037,iRobot Roomba j7+ Vacuum,Home & Kitchen,Self-emptying robot vacuum with precision navigation and obstacle avoidance,599.99,4.4,434,iRobot,home & kitchen irobot roomba j7+ vacuum
+1038,YETI Rambler 30oz Tumbler,Home & Kitchen,Double-wall vacuum insulated tumbler keeps drinks cold or hot for hours,38.0,4.7,465,YETI,home & kitchen yeti rambler 30oz tumbler
+1039,OXO Good Grips Knife Set,Home & Kitchen,Professional 15-piece knife set with comfortable soft-grip handles,149.99,4.6,23,OXO,home & kitchen oxo good grips knife set
+1040,Coway AP-1512HH Air Purifier,Home & Kitchen,True HEPA air purifier removing 99.97% of particles for cleaner indoor air,149.99,4.7,408,Coway,home & kitchen coway ap-1512hh air purifier
+1041,Bowflex SelectTech 552 Dumbbells,Sports & Fitness,Adjustable dumbbells replace 15 sets of weights with dial adjustment system,429.0,4.7,432,Bowflex,sports & fitness bowflex selecttech 552 dumbbells
+1042,Garmin Forerunner 265 Watch,Sports & Fitness,GPS smartwatch with AMOLED display heart rate and advanced training metrics,449.99,4.5,101,Garmin,sports & fitness garmin forerunner 265 watch
+1043,Theragun Prime Massager,Sports & Fitness,Percussive therapy device for muscle recovery with 5 attachments and app control,299.0,4.4,377,Theragun,sports & fitness theragun prime massager
+1044,TRX GO Suspension Trainer,Sports & Fitness,Full-body workout system using bodyweight for strength flexibility and endurance,149.99,4.5,236,TRX,sports & fitness trx go suspension trainer
+1045,NordicTrack T Series Treadmill,Sports & Fitness,Smart treadmill with 10-inch touchscreen and iFIT coach integration,799.99,4.3,194,NordicTrack,sports & fitness nordictrack t series treadmill
+1046,Manduka PRO Yoga Mat,Sports & Fitness,Professional-grade yoga mat with lifetime guarantee and superior cushioning,120.0,4.8,162,Manduka,sports & fitness manduka pro yoga mat
+1047,Under Armour Project Rock Bag,Sports & Fitness,Durable gym bag with wet and dry compartment separation and laptop sleeve,74.99,4.4,99,Under,sports & fitness under armour project rock bag
+1048,Hydro Flask 32oz Water Bottle,Sports & Fitness,TempShield insulated stainless steel bottle keeps liquids cold 24 hours,44.95,4.8,130,Hydro,sports & fitness hydro flask 32oz water bottle
+1049,Jaybird Vista 2 Earbuds,Sports & Fitness,True wireless sport earbuds with IP68 waterproofing and 8-hour battery life,179.99,4.3,410,Jaybird,sports & fitness jaybird vista 2 earbuds
+1050,SKLZ Speed Agility Ladder,Sports & Fitness,Flat rung agility ladder for footwork training speed and coordination drills,29.99,4.6,192,SKLZ,sports & fitness sklz speed agility ladder

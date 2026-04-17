@@ -1,0 +1,13 @@
+{
+  "svd": {
+    "rmse": 0.4622,
+    "mae": 0.365,
+    "precision_at_10": 0.0329
+  },
+  "item_item_cf": {
+    "precision_at_10": 0.0341
+  },
+  "user_user_cf": {
+    "precision_at_10": 0.028
+  }
+}

@@ -1,0 +1,501 @@
+user_id,persona,age,gender,location,preferred_categories,budget_tier,signup_date,device_preference
+1,tech_enthusiast,46,F,Delhi,"Electronics,Books",high,2025-03-15,desktop
+2,fashionista,32,M,Ahmedabad,"Clothing,Sports & Fitness",high,2024-09-14,mobile
+3,student,25,F,Delhi,"Books,Electronics,Clothing",low,2024-08-29,desktop
+4,student,38,Other,Hyderabad,"Books,Electronics,Clothing",low,2024-08-03,mobile
+5,home_chef,36,M,Chennai,"Home & Kitchen,Books",medium,2025-05-25,mobile
+6,student,40,M,Pune,"Books,Electronics,Clothing",low,2025-06-06,desktop
+7,fashionista,28,F,Bangalore,"Clothing,Sports & Fitness",high,2025-03-03,desktop
+8,fitness_lover,28,F,Delhi,"Sports & Fitness,Clothing",medium,2024-07-02,tablet
+9,tech_enthusiast,41,Other,Chennai,"Electronics,Books",high,2025-10-01,desktop
+10,fitness_lover,53,Other,Chennai,"Sports & Fitness,Clothing",medium,2025-04-19,mobile
+11,fitness_lover,41,M,Hyderabad,"Sports & Fitness,Clothing",medium,2025-01-31,desktop
+12,tech_enthusiast,20,Other,Hyderabad,"Electronics,Books",high,2025-08-12,tablet
+13,bookworm,39,Other,Ahmedabad,"Books,Home & Kitchen",low,2025-10-22,desktop
+14,tech_enthusiast,19,Other,Kolkata,"Electronics,Books",high,2024-07-27,desktop
+15,student,41,F,Hyderabad,"Books,Electronics,Clothing",low,2025-08-05,mobile
+16,bookworm,47,M,Mumbai,"Books,Home & Kitchen",low,2025-11-25,mobile
+17,fashionista,19,Other,Pune,"Clothing,Sports & Fitness",high,2024-07-15,mobile
+18,bookworm,38,Other,Ahmedabad,"Books,Home & Kitchen",low,2024-09-22,desktop
+19,student,50,M,Delhi,"Books,Electronics,Clothing",low,2024-04-18,tablet
+20,home_chef,29,Other,Hyderabad,"Home & Kitchen,Books",medium,2025-11-23,desktop
+21,bookworm,39,F,Mumbai,"Books,Home & Kitchen",low,2025-06-21,tablet
+22,home_chef,42,Other,Delhi,"Home & Kitchen,Books",medium,2024-06-15,desktop
+23,student,44,Other,Chennai,"Books,Electronics,Clothing",low,2025-10-12,desktop
+24,home_chef,45,Other,Mumbai,"Home & Kitchen,Books",medium,2024-07-12,desktop
+25,bookworm,33,M,Hyderabad,"Books,Home & Kitchen",low,2025-05-07,mobile
+26,tech_enthusiast,32,Other,Delhi,"Electronics,Books",high,2025-12-20,tablet
+27,bookworm,20,M,Bangalore,"Books,Home & Kitchen",low,2025-11-06,tablet
+28,bookworm,54,Other,Bangalore,"Books,Home & Kitchen",low,2025-06-19,tablet
+29,student,24,F,Chennai,"Books,Electronics,Clothing",low,2024-09-11,tablet
+30,home_chef,38,Other,Kolkata,"Home & Kitchen,Books",medium,2025-02-02,tablet
+31,fashionista,26,F,Ahmedabad,"Clothing,Sports & Fitness",high,2025-11-14,mobile
+32,fitness_lover,35,F,Mumbai,"Sports & Fitness,Clothing",medium,2024-07-23,tablet
+33,fitness_lover,21,M,Mumbai,"Sports & Fitness,Clothing",medium,2026-01-04,tablet
+34,fashionista,42,M,Delhi,"Clothing,Sports & Fitness",high,2026-02-13,desktop
+35,tech_enthusiast,31,M,Kolkata,"Electronics,Books",high,2024-05-01,desktop
+36,fitness_lover,26,M,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-07-12,desktop
+37,student,43,M,Delhi,"Books,Electronics,Clothing",low,2025-12-08,tablet
+38,bookworm,19,F,Pune,"Books,Home & Kitchen",low,2024-11-24,tablet
+39,tech_enthusiast,37,Other,Delhi,"Electronics,Books",high,2026-01-14,desktop
+40,home_chef,45,M,Chennai,"Home & Kitchen,Books",medium,2025-09-02,mobile
+41,fashionista,24,M,Pune,"Clothing,Sports & Fitness",high,2025-09-11,desktop
+42,bookworm,25,M,Ahmedabad,"Books,Home & Kitchen",low,2024-08-31,mobile
+43,tech_enthusiast,52,Other,Mumbai,"Electronics,Books",high,2025-12-12,mobile
+44,tech_enthusiast,31,F,Ahmedabad,"Electronics,Books",high,2025-08-11,desktop
+45,student,34,M,Pune,"Books,Electronics,Clothing",low,2026-03-15,desktop
+46,fitness_lover,53,F,Kolkata,"Sports & Fitness,Clothing",medium,2025-01-08,tablet
+47,student,21,Other,Ahmedabad,"Books,Electronics,Clothing",low,2025-10-10,mobile
+48,fitness_lover,19,M,Mumbai,"Sports & Fitness,Clothing",medium,2025-04-30,mobile
+49,tech_enthusiast,23,F,Bangalore,"Electronics,Books",high,2026-01-18,tablet
+50,tech_enthusiast,21,M,Delhi,"Electronics,Books",high,2024-07-16,mobile
+51,home_chef,46,M,Pune,"Home & Kitchen,Books",medium,2025-11-15,tablet
+52,fitness_lover,35,Other,Mumbai,"Sports & Fitness,Clothing",medium,2024-06-21,mobile
+53,bookworm,43,Other,Hyderabad,"Books,Home & Kitchen",low,2025-06-23,mobile
+54,home_chef,51,F,Chennai,"Home & Kitchen,Books",medium,2025-06-19,desktop
+55,tech_enthusiast,27,Other,Kolkata,"Electronics,Books",high,2024-12-04,desktop
+56,student,53,M,Mumbai,"Books,Electronics,Clothing",low,2024-12-03,tablet
+57,student,31,M,Delhi,"Books,Electronics,Clothing",low,2024-09-13,mobile
+58,bookworm,48,M,Hyderabad,"Books,Home & Kitchen",low,2026-01-06,mobile
+59,fitness_lover,32,M,Ahmedabad,"Sports & Fitness,Clothing",medium,2024-09-07,tablet
+60,fitness_lover,25,Other,Mumbai,"Sports & Fitness,Clothing",medium,2024-05-03,tablet
+61,fitness_lover,31,Other,Delhi,"Sports & Fitness,Clothing",medium,2025-10-31,desktop
+62,tech_enthusiast,40,M,Bangalore,"Electronics,Books",high,2025-06-12,desktop
+63,fashionista,38,Other,Hyderabad,"Clothing,Sports & Fitness",high,2025-08-21,tablet
+64,fashionista,33,F,Ahmedabad,"Clothing,Sports & Fitness",high,2025-07-03,mobile
+65,tech_enthusiast,35,F,Kolkata,"Electronics,Books",high,2026-01-31,mobile
+66,fitness_lover,41,M,Kolkata,"Sports & Fitness,Clothing",medium,2025-10-03,tablet
+67,bookworm,43,Other,Pune,"Books,Home & Kitchen",low,2024-08-20,mobile
+68,tech_enthusiast,42,Other,Bangalore,"Electronics,Books",high,2024-09-05,mobile
+69,student,46,Other,Bangalore,"Books,Electronics,Clothing",low,2025-01-01,mobile
+70,tech_enthusiast,32,F,Mumbai,"Electronics,Books",high,2025-03-16,mobile
+71,home_chef,18,Other,Delhi,"Home & Kitchen,Books",medium,2025-03-20,tablet
+72,student,42,F,Bangalore,"Books,Electronics,Clothing",low,2025-07-18,mobile
+73,student,24,M,Pune,"Books,Electronics,Clothing",low,2026-02-20,mobile
+74,home_chef,26,F,Pune,"Home & Kitchen,Books",medium,2024-05-01,tablet
+75,student,41,F,Bangalore,"Books,Electronics,Clothing",low,2025-11-27,desktop
+76,student,18,F,Chennai,"Books,Electronics,Clothing",low,2025-08-25,desktop
+77,fitness_lover,25,M,Chennai,"Sports & Fitness,Clothing",medium,2026-02-21,tablet
+78,tech_enthusiast,41,F,Kolkata,"Electronics,Books",high,2026-01-05,desktop
+79,fitness_lover,28,Other,Pune,"Sports & Fitness,Clothing",medium,2024-04-21,tablet
+80,fitness_lover,34,M,Delhi,"Sports & Fitness,Clothing",medium,2025-06-23,mobile
+81,fashionista,25,F,Mumbai,"Clothing,Sports & Fitness",high,2025-11-26,tablet
+82,bookworm,52,Other,Hyderabad,"Books,Home & Kitchen",low,2024-12-26,tablet
+83,student,52,M,Pune,"Books,Electronics,Clothing",low,2024-08-04,mobile
+84,fitness_lover,50,Other,Pune,"Sports & Fitness,Clothing",medium,2026-03-16,tablet
+85,student,22,Other,Chennai,"Books,Electronics,Clothing",low,2025-03-10,desktop
+86,tech_enthusiast,45,Other,Hyderabad,"Electronics,Books",high,2024-06-17,desktop
+87,home_chef,24,M,Kolkata,"Home & Kitchen,Books",medium,2024-10-14,desktop
+88,home_chef,26,F,Pune,"Home & Kitchen,Books",medium,2025-05-19,tablet
+89,tech_enthusiast,25,F,Pune,"Electronics,Books",high,2024-04-23,tablet
+90,student,29,Other,Kolkata,"Books,Electronics,Clothing",low,2025-01-26,tablet
+91,student,51,F,Kolkata,"Books,Electronics,Clothing",low,2025-08-14,desktop
+92,home_chef,50,Other,Hyderabad,"Home & Kitchen,Books",medium,2024-11-26,desktop
+93,bookworm,40,M,Ahmedabad,"Books,Home & Kitchen",low,2025-09-25,tablet
+94,tech_enthusiast,41,Other,Hyderabad,"Electronics,Books",high,2025-12-12,mobile
+95,home_chef,54,M,Chennai,"Home & Kitchen,Books",medium,2025-10-18,mobile
+96,tech_enthusiast,52,F,Delhi,"Electronics,Books",high,2024-12-06,desktop
+97,student,39,Other,Chennai,"Books,Electronics,Clothing",low,2025-02-17,desktop
+98,bookworm,44,M,Mumbai,"Books,Home & Kitchen",low,2025-11-28,desktop
+99,fitness_lover,52,Other,Ahmedabad,"Sports & Fitness,Clothing",medium,2026-01-25,tablet
+100,fitness_lover,18,M,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-11-01,desktop
+101,home_chef,52,Other,Hyderabad,"Home & Kitchen,Books",medium,2024-12-19,tablet
+102,student,54,Other,Pune,"Books,Electronics,Clothing",low,2024-09-02,desktop
+103,student,31,Other,Ahmedabad,"Books,Electronics,Clothing",low,2024-12-12,desktop
+104,home_chef,20,Other,Kolkata,"Home & Kitchen,Books",medium,2024-09-30,desktop
+105,fashionista,18,F,Ahmedabad,"Clothing,Sports & Fitness",high,2025-12-28,tablet
+106,fitness_lover,22,F,Hyderabad,"Sports & Fitness,Clothing",medium,2025-04-24,tablet
+107,tech_enthusiast,43,M,Chennai,"Electronics,Books",high,2025-02-18,tablet
+108,tech_enthusiast,31,M,Delhi,"Electronics,Books",high,2025-01-17,desktop
+109,fitness_lover,44,F,Pune,"Sports & Fitness,Clothing",medium,2026-01-13,mobile
+110,student,26,F,Mumbai,"Books,Electronics,Clothing",low,2024-08-05,desktop
+111,bookworm,32,F,Kolkata,"Books,Home & Kitchen",low,2025-02-11,desktop
+112,fashionista,32,Other,Chennai,"Clothing,Sports & Fitness",high,2024-11-03,mobile
+113,fitness_lover,43,F,Mumbai,"Sports & Fitness,Clothing",medium,2025-02-12,desktop
+114,home_chef,30,F,Bangalore,"Home & Kitchen,Books",medium,2024-11-24,mobile
+115,student,49,Other,Mumbai,"Books,Electronics,Clothing",low,2025-02-07,tablet
+116,fashionista,49,M,Delhi,"Clothing,Sports & Fitness",high,2024-05-28,desktop
+117,tech_enthusiast,21,F,Bangalore,"Electronics,Books",high,2026-01-25,desktop
+118,fitness_lover,47,M,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-04-17,desktop
+119,home_chef,54,F,Kolkata,"Home & Kitchen,Books",medium,2025-01-10,desktop
+120,student,40,F,Mumbai,"Books,Electronics,Clothing",low,2024-09-11,mobile
+121,student,32,F,Chennai,"Books,Electronics,Clothing",low,2024-05-21,mobile
+122,home_chef,46,Other,Mumbai,"Home & Kitchen,Books",medium,2026-02-14,mobile
+123,tech_enthusiast,53,M,Bangalore,"Electronics,Books",high,2025-07-16,mobile
+124,bookworm,30,M,Chennai,"Books,Home & Kitchen",low,2024-11-26,tablet
+125,fitness_lover,49,F,Bangalore,"Sports & Fitness,Clothing",medium,2024-07-05,tablet
+126,student,24,Other,Delhi,"Books,Electronics,Clothing",low,2025-10-01,desktop
+127,tech_enthusiast,39,M,Kolkata,"Electronics,Books",high,2024-08-05,tablet
+128,student,45,F,Pune,"Books,Electronics,Clothing",low,2025-08-26,mobile
+129,fashionista,19,Other,Chennai,"Clothing,Sports & Fitness",high,2025-12-03,tablet
+130,home_chef,23,Other,Delhi,"Home & Kitchen,Books",medium,2024-08-15,mobile
+131,fitness_lover,45,F,Hyderabad,"Sports & Fitness,Clothing",medium,2026-01-06,tablet
+132,fashionista,45,M,Pune,"Clothing,Sports & Fitness",high,2024-11-01,mobile
+133,bookworm,37,F,Ahmedabad,"Books,Home & Kitchen",low,2025-10-12,desktop
+134,tech_enthusiast,47,Other,Kolkata,"Electronics,Books",high,2024-06-25,tablet
+135,home_chef,28,F,Pune,"Home & Kitchen,Books",medium,2024-07-19,desktop
+136,fitness_lover,45,M,Delhi,"Sports & Fitness,Clothing",medium,2025-06-05,desktop
+137,fitness_lover,42,F,Pune,"Sports & Fitness,Clothing",medium,2025-04-07,mobile
+138,bookworm,50,F,Bangalore,"Books,Home & Kitchen",low,2024-11-03,mobile
+139,fitness_lover,18,F,Hyderabad,"Sports & Fitness,Clothing",medium,2025-06-04,tablet
+140,home_chef,44,F,Mumbai,"Home & Kitchen,Books",medium,2024-10-04,mobile
+141,tech_enthusiast,30,Other,Pune,"Electronics,Books",high,2024-11-02,tablet
+142,home_chef,20,Other,Ahmedabad,"Home & Kitchen,Books",medium,2024-05-25,tablet
+143,bookworm,23,M,Delhi,"Books,Home & Kitchen",low,2025-05-20,mobile
+144,bookworm,25,M,Kolkata,"Books,Home & Kitchen",low,2024-05-07,tablet
+145,fitness_lover,44,Other,Hyderabad,"Sports & Fitness,Clothing",medium,2025-01-06,tablet
+146,fashionista,26,F,Ahmedabad,"Clothing,Sports & Fitness",high,2025-06-13,desktop
+147,fitness_lover,54,M,Chennai,"Sports & Fitness,Clothing",medium,2025-04-28,mobile
+148,home_chef,50,Other,Bangalore,"Home & Kitchen,Books",medium,2025-09-02,mobile
+149,home_chef,41,F,Kolkata,"Home & Kitchen,Books",medium,2025-12-05,mobile
+150,fitness_lover,32,F,Bangalore,"Sports & Fitness,Clothing",medium,2025-05-12,mobile
+151,home_chef,49,M,Kolkata,"Home & Kitchen,Books",medium,2026-01-30,mobile
+152,fashionista,49,Other,Bangalore,"Clothing,Sports & Fitness",high,2024-06-02,desktop
+153,tech_enthusiast,41,M,Kolkata,"Electronics,Books",high,2024-11-22,desktop
+154,bookworm,29,M,Mumbai,"Books,Home & Kitchen",low,2025-07-02,desktop
+155,tech_enthusiast,19,M,Pune,"Electronics,Books",high,2024-10-30,mobile
+156,fashionista,20,Other,Mumbai,"Clothing,Sports & Fitness",high,2025-10-13,mobile
+157,student,54,F,Delhi,"Books,Electronics,Clothing",low,2025-07-06,mobile
+158,fashionista,34,F,Chennai,"Clothing,Sports & Fitness",high,2024-09-28,desktop
+159,bookworm,19,F,Kolkata,"Books,Home & Kitchen",low,2024-07-23,desktop
+160,fitness_lover,19,Other,Mumbai,"Sports & Fitness,Clothing",medium,2024-07-01,tablet
+161,tech_enthusiast,45,M,Chennai,"Electronics,Books",high,2025-06-20,tablet
+162,tech_enthusiast,40,M,Bangalore,"Electronics,Books",high,2024-08-29,mobile
+163,tech_enthusiast,54,F,Ahmedabad,"Electronics,Books",high,2024-07-17,desktop
+164,fitness_lover,49,M,Kolkata,"Sports & Fitness,Clothing",medium,2025-06-01,tablet
+165,student,50,M,Chennai,"Books,Electronics,Clothing",low,2025-06-20,tablet
+166,fashionista,18,M,Pune,"Clothing,Sports & Fitness",high,2025-11-20,tablet
+167,fitness_lover,36,M,Kolkata,"Sports & Fitness,Clothing",medium,2025-10-23,mobile
+168,tech_enthusiast,19,F,Kolkata,"Electronics,Books",high,2024-12-23,mobile
+169,bookworm,43,F,Pune,"Books,Home & Kitchen",low,2025-06-12,tablet
+170,fashionista,49,F,Delhi,"Clothing,Sports & Fitness",high,2024-07-13,mobile
+171,student,23,Other,Hyderabad,"Books,Electronics,Clothing",low,2024-07-07,desktop
+172,tech_enthusiast,49,M,Mumbai,"Electronics,Books",high,2024-04-28,desktop
+173,fashionista,21,M,Ahmedabad,"Clothing,Sports & Fitness",high,2024-10-02,tablet
+174,bookworm,28,F,Bangalore,"Books,Home & Kitchen",low,2024-07-26,desktop
+175,fashionista,34,F,Delhi,"Clothing,Sports & Fitness",high,2024-11-21,desktop
+176,bookworm,41,F,Delhi,"Books,Home & Kitchen",low,2025-10-04,desktop
+177,bookworm,22,F,Kolkata,"Books,Home & Kitchen",low,2024-05-08,desktop
+178,student,51,Other,Mumbai,"Books,Electronics,Clothing",low,2024-12-07,mobile
+179,fitness_lover,23,F,Delhi,"Sports & Fitness,Clothing",medium,2025-01-28,tablet
+180,student,39,M,Ahmedabad,"Books,Electronics,Clothing",low,2025-01-18,mobile
+181,tech_enthusiast,28,F,Ahmedabad,"Electronics,Books",high,2024-06-15,desktop
+182,home_chef,33,M,Kolkata,"Home & Kitchen,Books",medium,2024-09-01,mobile
+183,student,50,F,Ahmedabad,"Books,Electronics,Clothing",low,2025-11-13,mobile
+184,student,26,Other,Chennai,"Books,Electronics,Clothing",low,2025-10-06,desktop
+185,fashionista,23,Other,Pune,"Clothing,Sports & Fitness",high,2025-12-12,mobile
+186,student,33,M,Ahmedabad,"Books,Electronics,Clothing",low,2025-11-17,tablet
+187,student,46,F,Kolkata,"Books,Electronics,Clothing",low,2024-10-12,tablet
+188,fitness_lover,20,F,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-07-11,desktop
+189,fashionista,37,F,Chennai,"Clothing,Sports & Fitness",high,2024-07-12,tablet
+190,home_chef,53,M,Delhi,"Home & Kitchen,Books",medium,2025-06-08,desktop
+191,fitness_lover,36,Other,Kolkata,"Sports & Fitness,Clothing",medium,2026-03-15,desktop
+192,home_chef,43,Other,Ahmedabad,"Home & Kitchen,Books",medium,2025-10-16,desktop
+193,fashionista,20,F,Hyderabad,"Clothing,Sports & Fitness",high,2024-08-29,tablet
+194,fitness_lover,36,F,Chennai,"Sports & Fitness,Clothing",medium,2025-07-16,tablet
+195,bookworm,37,F,Mumbai,"Books,Home & Kitchen",low,2025-04-26,tablet
+196,bookworm,49,F,Pune,"Books,Home & Kitchen",low,2024-05-07,tablet
+197,student,24,F,Mumbai,"Books,Electronics,Clothing",low,2025-11-08,tablet
+198,student,50,F,Delhi,"Books,Electronics,Clothing",low,2024-12-22,mobile
+199,bookworm,35,F,Mumbai,"Books,Home & Kitchen",low,2025-10-21,desktop
+200,student,18,M,Delhi,"Books,Electronics,Clothing",low,2024-11-22,desktop
+201,fitness_lover,28,Other,Pune,"Sports & Fitness,Clothing",medium,2024-05-21,mobile
+202,student,45,Other,Pune,"Books,Electronics,Clothing",low,2025-04-27,tablet
+203,home_chef,42,F,Mumbai,"Home & Kitchen,Books",medium,2024-06-23,mobile
+204,fitness_lover,40,Other,Kolkata,"Sports & Fitness,Clothing",medium,2025-07-28,tablet
+205,tech_enthusiast,48,M,Delhi,"Electronics,Books",high,2024-12-18,mobile
+206,home_chef,47,M,Mumbai,"Home & Kitchen,Books",medium,2025-04-19,mobile
+207,fitness_lover,52,F,Pune,"Sports & Fitness,Clothing",medium,2025-10-19,mobile
+208,fashionista,24,Other,Bangalore,"Clothing,Sports & Fitness",high,2025-09-24,mobile
+209,tech_enthusiast,33,F,Chennai,"Electronics,Books",high,2024-10-24,tablet
+210,tech_enthusiast,43,F,Kolkata,"Electronics,Books",high,2024-12-02,desktop
+211,home_chef,19,F,Kolkata,"Home & Kitchen,Books",medium,2024-04-23,tablet
+212,tech_enthusiast,18,F,Hyderabad,"Electronics,Books",high,2024-07-24,desktop
+213,fashionista,29,F,Kolkata,"Clothing,Sports & Fitness",high,2024-12-05,desktop
+214,tech_enthusiast,22,F,Ahmedabad,"Electronics,Books",high,2025-11-28,mobile
+215,bookworm,54,F,Kolkata,"Books,Home & Kitchen",low,2025-05-19,mobile
+216,student,49,Other,Pune,"Books,Electronics,Clothing",low,2025-06-09,mobile
+217,fashionista,26,Other,Mumbai,"Clothing,Sports & Fitness",high,2024-07-05,tablet
+218,bookworm,52,F,Chennai,"Books,Home & Kitchen",low,2024-07-04,desktop
+219,fitness_lover,36,M,Kolkata,"Sports & Fitness,Clothing",medium,2024-04-22,tablet
+220,home_chef,33,Other,Bangalore,"Home & Kitchen,Books",medium,2024-06-12,mobile
+221,student,20,Other,Mumbai,"Books,Electronics,Clothing",low,2025-05-05,desktop
+222,tech_enthusiast,37,F,Bangalore,"Electronics,Books",high,2025-12-15,desktop
+223,fitness_lover,41,F,Bangalore,"Sports & Fitness,Clothing",medium,2025-08-24,mobile
+224,home_chef,50,F,Kolkata,"Home & Kitchen,Books",medium,2025-09-30,desktop
+225,student,41,F,Kolkata,"Books,Electronics,Clothing",low,2025-04-05,mobile
+226,bookworm,28,M,Bangalore,"Books,Home & Kitchen",low,2025-07-29,tablet
+227,home_chef,25,F,Hyderabad,"Home & Kitchen,Books",medium,2025-12-15,desktop
+228,tech_enthusiast,53,Other,Delhi,"Electronics,Books",high,2024-12-07,desktop
+229,home_chef,37,Other,Kolkata,"Home & Kitchen,Books",medium,2024-07-27,desktop
+230,student,52,F,Delhi,"Books,Electronics,Clothing",low,2024-04-25,mobile
+231,bookworm,42,Other,Hyderabad,"Books,Home & Kitchen",low,2024-07-01,mobile
+232,fashionista,52,Other,Ahmedabad,"Clothing,Sports & Fitness",high,2025-05-12,tablet
+233,bookworm,42,M,Mumbai,"Books,Home & Kitchen",low,2026-02-07,desktop
+234,student,46,M,Delhi,"Books,Electronics,Clothing",low,2025-07-20,tablet
+235,tech_enthusiast,35,F,Hyderabad,"Electronics,Books",high,2024-04-30,tablet
+236,home_chef,35,Other,Pune,"Home & Kitchen,Books",medium,2024-07-24,tablet
+237,home_chef,19,F,Delhi,"Home & Kitchen,Books",medium,2024-11-01,tablet
+238,bookworm,52,F,Mumbai,"Books,Home & Kitchen",low,2025-03-03,mobile
+239,bookworm,33,M,Hyderabad,"Books,Home & Kitchen",low,2025-12-06,tablet
+240,fitness_lover,53,Other,Hyderabad,"Sports & Fitness,Clothing",medium,2026-01-14,desktop
+241,fitness_lover,50,M,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-12-14,tablet
+242,fitness_lover,21,Other,Mumbai,"Sports & Fitness,Clothing",medium,2026-01-25,desktop
+243,fitness_lover,50,M,Chennai,"Sports & Fitness,Clothing",medium,2026-01-06,tablet
+244,fitness_lover,31,M,Chennai,"Sports & Fitness,Clothing",medium,2025-04-15,mobile
+245,home_chef,38,Other,Mumbai,"Home & Kitchen,Books",medium,2025-06-07,mobile
+246,student,37,Other,Kolkata,"Books,Electronics,Clothing",low,2025-09-20,mobile
+247,home_chef,25,M,Bangalore,"Home & Kitchen,Books",medium,2026-03-02,desktop
+248,home_chef,24,M,Hyderabad,"Home & Kitchen,Books",medium,2026-03-01,mobile
+249,fitness_lover,20,M,Pune,"Sports & Fitness,Clothing",medium,2024-09-25,mobile
+250,home_chef,34,F,Ahmedabad,"Home & Kitchen,Books",medium,2025-03-12,tablet
+251,fashionista,50,F,Chennai,"Clothing,Sports & Fitness",high,2024-06-26,mobile
+252,home_chef,29,Other,Kolkata,"Home & Kitchen,Books",medium,2024-12-03,tablet
+253,student,39,M,Ahmedabad,"Books,Electronics,Clothing",low,2025-01-30,desktop
+254,home_chef,39,F,Ahmedabad,"Home & Kitchen,Books",medium,2026-01-01,mobile
+255,fitness_lover,47,M,Delhi,"Sports & Fitness,Clothing",medium,2025-11-08,desktop
+256,fashionista,25,Other,Hyderabad,"Clothing,Sports & Fitness",high,2025-02-20,tablet
+257,fashionista,44,F,Pune,"Clothing,Sports & Fitness",high,2025-12-06,tablet
+258,tech_enthusiast,44,Other,Chennai,"Electronics,Books",high,2025-01-01,desktop
+259,student,51,F,Hyderabad,"Books,Electronics,Clothing",low,2024-12-08,desktop
+260,bookworm,38,M,Hyderabad,"Books,Home & Kitchen",low,2025-01-04,desktop
+261,home_chef,47,F,Bangalore,"Home & Kitchen,Books",medium,2024-11-17,mobile
+262,tech_enthusiast,50,M,Delhi,"Electronics,Books",high,2024-12-30,mobile
+263,home_chef,45,F,Bangalore,"Home & Kitchen,Books",medium,2024-08-25,mobile
+264,fashionista,50,Other,Hyderabad,"Clothing,Sports & Fitness",high,2024-04-30,mobile
+265,bookworm,22,Other,Pune,"Books,Home & Kitchen",low,2026-01-24,desktop
+266,fashionista,36,F,Delhi,"Clothing,Sports & Fitness",high,2024-08-03,tablet
+267,fitness_lover,21,Other,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-07-31,mobile
+268,fitness_lover,52,Other,Hyderabad,"Sports & Fitness,Clothing",medium,2025-11-20,desktop
+269,fashionista,34,F,Mumbai,"Clothing,Sports & Fitness",high,2024-07-02,tablet
+270,student,45,F,Mumbai,"Books,Electronics,Clothing",low,2025-09-14,desktop
+271,home_chef,47,F,Hyderabad,"Home & Kitchen,Books",medium,2025-03-23,mobile
+272,tech_enthusiast,46,M,Pune,"Electronics,Books",high,2026-01-05,mobile
+273,home_chef,23,M,Delhi,"Home & Kitchen,Books",medium,2024-09-20,mobile
+274,fitness_lover,52,F,Hyderabad,"Sports & Fitness,Clothing",medium,2025-10-07,desktop
+275,fitness_lover,54,F,Delhi,"Sports & Fitness,Clothing",medium,2026-01-23,mobile
+276,tech_enthusiast,41,Other,Mumbai,"Electronics,Books",high,2024-04-26,mobile
+277,fitness_lover,46,Other,Pune,"Sports & Fitness,Clothing",medium,2024-11-05,tablet
+278,bookworm,48,F,Chennai,"Books,Home & Kitchen",low,2024-10-09,mobile
+279,fitness_lover,52,M,Kolkata,"Sports & Fitness,Clothing",medium,2024-04-22,tablet
+280,fashionista,50,Other,Kolkata,"Clothing,Sports & Fitness",high,2026-01-30,mobile
+281,bookworm,38,Other,Mumbai,"Books,Home & Kitchen",low,2026-03-10,mobile
+282,fitness_lover,49,M,Bangalore,"Sports & Fitness,Clothing",medium,2025-06-29,desktop
+283,fitness_lover,40,M,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-01-01,mobile
+284,tech_enthusiast,50,Other,Chennai,"Electronics,Books",high,2024-10-21,tablet
+285,student,20,F,Delhi,"Books,Electronics,Clothing",low,2025-02-04,tablet
+286,tech_enthusiast,35,M,Ahmedabad,"Electronics,Books",high,2025-12-28,desktop
+287,fashionista,42,Other,Pune,"Clothing,Sports & Fitness",high,2024-05-31,desktop
+288,fitness_lover,48,F,Mumbai,"Sports & Fitness,Clothing",medium,2025-04-19,mobile
+289,student,20,Other,Ahmedabad,"Books,Electronics,Clothing",low,2025-03-12,mobile
+290,bookworm,41,M,Chennai,"Books,Home & Kitchen",low,2024-12-26,tablet
+291,bookworm,49,M,Pune,"Books,Home & Kitchen",low,2025-05-04,tablet
+292,fitness_lover,39,F,Bangalore,"Sports & Fitness,Clothing",medium,2025-12-29,tablet
+293,fashionista,40,Other,Chennai,"Clothing,Sports & Fitness",high,2025-03-25,desktop
+294,home_chef,19,Other,Bangalore,"Home & Kitchen,Books",medium,2025-07-19,mobile
+295,tech_enthusiast,44,M,Bangalore,"Electronics,Books",high,2024-07-09,mobile
+296,home_chef,19,Other,Delhi,"Home & Kitchen,Books",medium,2025-09-17,tablet
+297,bookworm,43,Other,Ahmedabad,"Books,Home & Kitchen",low,2024-04-19,tablet
+298,fashionista,34,Other,Hyderabad,"Clothing,Sports & Fitness",high,2024-06-13,desktop
+299,tech_enthusiast,50,M,Ahmedabad,"Electronics,Books",high,2024-12-20,tablet
+300,fitness_lover,26,F,Mumbai,"Sports & Fitness,Clothing",medium,2025-03-22,tablet
+301,tech_enthusiast,46,F,Ahmedabad,"Electronics,Books",high,2026-02-07,mobile
+302,fitness_lover,43,F,Delhi,"Sports & Fitness,Clothing",medium,2024-05-26,mobile
+303,fashionista,52,Other,Pune,"Clothing,Sports & Fitness",high,2024-11-29,tablet
+304,fashionista,42,Other,Mumbai,"Clothing,Sports & Fitness",high,2024-12-12,tablet
+305,home_chef,41,F,Ahmedabad,"Home & Kitchen,Books",medium,2024-10-20,mobile
+306,student,30,F,Delhi,"Books,Electronics,Clothing",low,2025-03-31,tablet
+307,tech_enthusiast,24,Other,Bangalore,"Electronics,Books",high,2026-02-05,mobile
+308,home_chef,53,F,Bangalore,"Home & Kitchen,Books",medium,2025-03-10,desktop
+309,student,37,F,Pune,"Books,Electronics,Clothing",low,2025-04-05,tablet
+310,fashionista,18,Other,Hyderabad,"Clothing,Sports & Fitness",high,2026-01-09,desktop
+311,tech_enthusiast,25,Other,Pune,"Electronics,Books",high,2025-05-31,desktop
+312,home_chef,33,Other,Bangalore,"Home & Kitchen,Books",medium,2025-04-10,mobile
+313,fashionista,31,M,Hyderabad,"Clothing,Sports & Fitness",high,2025-05-04,tablet
+314,home_chef,29,F,Bangalore,"Home & Kitchen,Books",medium,2024-07-16,tablet
+315,student,40,F,Pune,"Books,Electronics,Clothing",low,2024-05-28,desktop
+316,student,32,Other,Delhi,"Books,Electronics,Clothing",low,2024-05-25,tablet
+317,bookworm,45,F,Mumbai,"Books,Home & Kitchen",low,2025-03-11,desktop
+318,tech_enthusiast,51,M,Hyderabad,"Electronics,Books",high,2024-11-05,mobile
+319,fitness_lover,19,M,Bangalore,"Sports & Fitness,Clothing",medium,2025-12-28,desktop
+320,student,49,M,Mumbai,"Books,Electronics,Clothing",low,2024-05-09,desktop
+321,student,40,Other,Bangalore,"Books,Electronics,Clothing",low,2024-07-14,desktop
+322,tech_enthusiast,39,M,Bangalore,"Electronics,Books",high,2024-12-24,mobile
+323,bookworm,42,Other,Chennai,"Books,Home & Kitchen",low,2024-12-18,tablet
+324,fitness_lover,39,Other,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-07-21,tablet
+325,fitness_lover,39,F,Chennai,"Sports & Fitness,Clothing",medium,2025-03-06,tablet
+326,student,23,F,Ahmedabad,"Books,Electronics,Clothing",low,2025-06-02,desktop
+327,bookworm,32,F,Bangalore,"Books,Home & Kitchen",low,2025-08-25,tablet
+328,tech_enthusiast,54,F,Mumbai,"Electronics,Books",high,2024-05-30,desktop
+329,student,50,Other,Delhi,"Books,Electronics,Clothing",low,2024-10-05,mobile
+330,fitness_lover,25,M,Kolkata,"Sports & Fitness,Clothing",medium,2024-12-12,tablet
+331,tech_enthusiast,22,F,Delhi,"Electronics,Books",high,2025-08-02,desktop
+332,student,21,M,Pune,"Books,Electronics,Clothing",low,2026-01-22,desktop
+333,bookworm,23,M,Pune,"Books,Home & Kitchen",low,2025-12-24,desktop
+334,fitness_lover,49,F,Delhi,"Sports & Fitness,Clothing",medium,2024-05-21,desktop
+335,home_chef,47,M,Mumbai,"Home & Kitchen,Books",medium,2025-05-28,desktop
+336,home_chef,52,M,Ahmedabad,"Home & Kitchen,Books",medium,2024-12-13,tablet
+337,tech_enthusiast,33,M,Mumbai,"Electronics,Books",high,2025-06-28,mobile
+338,student,30,Other,Pune,"Books,Electronics,Clothing",low,2025-11-24,desktop
+339,fitness_lover,47,M,Mumbai,"Sports & Fitness,Clothing",medium,2025-07-16,desktop
+340,fashionista,36,Other,Ahmedabad,"Clothing,Sports & Fitness",high,2026-01-12,mobile
+341,student,34,F,Mumbai,"Books,Electronics,Clothing",low,2024-06-08,tablet
+342,fashionista,36,Other,Bangalore,"Clothing,Sports & Fitness",high,2025-05-23,desktop
+343,tech_enthusiast,45,F,Chennai,"Electronics,Books",high,2024-08-10,desktop
+344,tech_enthusiast,43,Other,Delhi,"Electronics,Books",high,2024-09-27,desktop
+345,tech_enthusiast,54,Other,Mumbai,"Electronics,Books",high,2025-02-11,desktop
+346,tech_enthusiast,43,F,Hyderabad,"Electronics,Books",high,2025-07-01,tablet
+347,tech_enthusiast,40,M,Hyderabad,"Electronics,Books",high,2025-07-14,tablet
+348,home_chef,26,M,Hyderabad,"Home & Kitchen,Books",medium,2025-11-01,mobile
+349,fitness_lover,29,F,Bangalore,"Sports & Fitness,Clothing",medium,2024-11-27,tablet
+350,bookworm,18,M,Bangalore,"Books,Home & Kitchen",low,2026-01-12,tablet
+351,home_chef,18,F,Mumbai,"Home & Kitchen,Books",medium,2025-05-21,mobile
+352,tech_enthusiast,51,M,Mumbai,"Electronics,Books",high,2025-04-28,desktop
+353,bookworm,49,Other,Ahmedabad,"Books,Home & Kitchen",low,2025-07-01,mobile
+354,home_chef,42,M,Kolkata,"Home & Kitchen,Books",medium,2025-03-17,mobile
+355,student,18,F,Kolkata,"Books,Electronics,Clothing",low,2025-11-10,desktop
+356,bookworm,33,F,Ahmedabad,"Books,Home & Kitchen",low,2025-02-15,desktop
+357,student,22,F,Ahmedabad,"Books,Electronics,Clothing",low,2025-03-06,tablet
+358,fitness_lover,39,M,Pune,"Sports & Fitness,Clothing",medium,2025-12-27,desktop
+359,fashionista,46,M,Kolkata,"Clothing,Sports & Fitness",high,2025-04-23,mobile
+360,tech_enthusiast,20,Other,Kolkata,"Electronics,Books",high,2025-05-08,desktop
+361,fashionista,29,F,Bangalore,"Clothing,Sports & Fitness",high,2024-12-18,desktop
+362,bookworm,43,Other,Hyderabad,"Books,Home & Kitchen",low,2024-06-26,desktop
+363,fitness_lover,33,M,Delhi,"Sports & Fitness,Clothing",medium,2024-04-29,tablet
+364,bookworm,54,Other,Bangalore,"Books,Home & Kitchen",low,2026-02-14,mobile
+365,student,39,Other,Ahmedabad,"Books,Electronics,Clothing",low,2026-02-10,mobile
+366,tech_enthusiast,46,Other,Hyderabad,"Electronics,Books",high,2025-03-12,desktop
+367,student,31,M,Bangalore,"Books,Electronics,Clothing",low,2024-04-21,desktop
+368,student,45,F,Ahmedabad,"Books,Electronics,Clothing",low,2025-12-29,tablet
+369,tech_enthusiast,22,F,Pune,"Electronics,Books",high,2025-04-30,tablet
+370,fitness_lover,47,M,Mumbai,"Sports & Fitness,Clothing",medium,2025-09-08,desktop
+371,bookworm,22,Other,Delhi,"Books,Home & Kitchen",low,2025-06-22,desktop
+372,home_chef,29,M,Kolkata,"Home & Kitchen,Books",medium,2024-10-31,mobile
+373,tech_enthusiast,33,M,Ahmedabad,"Electronics,Books",high,2025-09-22,tablet
+374,bookworm,43,M,Hyderabad,"Books,Home & Kitchen",low,2024-05-03,desktop
+375,home_chef,43,Other,Kolkata,"Home & Kitchen,Books",medium,2025-05-14,mobile
+376,home_chef,38,Other,Bangalore,"Home & Kitchen,Books",medium,2025-03-12,tablet
+377,fitness_lover,53,M,Bangalore,"Sports & Fitness,Clothing",medium,2025-07-18,desktop
+378,tech_enthusiast,50,Other,Hyderabad,"Electronics,Books",high,2024-11-24,tablet
+379,tech_enthusiast,47,M,Delhi,"Electronics,Books",high,2025-05-05,desktop
+380,student,54,Other,Ahmedabad,"Books,Electronics,Clothing",low,2024-09-25,desktop
+381,home_chef,40,Other,Delhi,"Home & Kitchen,Books",medium,2025-11-09,desktop
+382,fashionista,27,F,Ahmedabad,"Clothing,Sports & Fitness",high,2024-04-20,tablet
+383,fitness_lover,22,Other,Bangalore,"Sports & Fitness,Clothing",medium,2025-11-05,desktop
+384,bookworm,53,M,Delhi,"Books,Home & Kitchen",low,2024-10-03,mobile
+385,fitness_lover,51,M,Hyderabad,"Sports & Fitness,Clothing",medium,2025-07-30,desktop
+386,student,48,Other,Kolkata,"Books,Electronics,Clothing",low,2025-12-27,desktop
+387,tech_enthusiast,27,Other,Kolkata,"Electronics,Books",high,2025-11-09,tablet
+388,fitness_lover,36,Other,Delhi,"Sports & Fitness,Clothing",medium,2024-10-19,tablet
+389,tech_enthusiast,49,Other,Bangalore,"Electronics,Books",high,2025-09-23,tablet
+390,fashionista,18,Other,Hyderabad,"Clothing,Sports & Fitness",high,2024-08-17,mobile
+391,student,22,M,Delhi,"Books,Electronics,Clothing",low,2026-01-30,tablet
+392,home_chef,21,F,Chennai,"Home & Kitchen,Books",medium,2024-08-09,desktop
+393,fashionista,33,M,Ahmedabad,"Clothing,Sports & Fitness",high,2024-06-13,tablet
+394,fitness_lover,41,F,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-07-10,tablet
+395,bookworm,33,F,Delhi,"Books,Home & Kitchen",low,2026-01-15,mobile
+396,bookworm,19,F,Ahmedabad,"Books,Home & Kitchen",low,2025-08-21,desktop
+397,fashionista,45,F,Hyderabad,"Clothing,Sports & Fitness",high,2025-03-29,desktop
+398,tech_enthusiast,49,F,Delhi,"Electronics,Books",high,2025-04-25,mobile
+399,bookworm,44,F,Ahmedabad,"Books,Home & Kitchen",low,2025-07-07,mobile
+400,tech_enthusiast,37,F,Pune,"Electronics,Books",high,2024-06-25,desktop
+401,fitness_lover,41,M,Hyderabad,"Sports & Fitness,Clothing",medium,2024-08-03,tablet
+402,fitness_lover,29,M,Ahmedabad,"Sports & Fitness,Clothing",medium,2024-10-06,desktop
+403,bookworm,52,F,Ahmedabad,"Books,Home & Kitchen",low,2026-02-22,mobile
+404,student,50,Other,Ahmedabad,"Books,Electronics,Clothing",low,2025-07-14,mobile
+405,fashionista,50,M,Mumbai,"Clothing,Sports & Fitness",high,2025-06-02,desktop
+406,fashionista,54,Other,Ahmedabad,"Clothing,Sports & Fitness",high,2025-05-29,tablet
+407,tech_enthusiast,29,M,Pune,"Electronics,Books",high,2025-10-31,desktop
+408,home_chef,20,F,Hyderabad,"Home & Kitchen,Books",medium,2026-01-30,desktop
+409,tech_enthusiast,18,Other,Chennai,"Electronics,Books",high,2025-03-11,tablet
+410,fitness_lover,50,F,Ahmedabad,"Sports & Fitness,Clothing",medium,2024-08-31,desktop
+411,student,27,Other,Delhi,"Books,Electronics,Clothing",low,2025-11-06,mobile
+412,bookworm,46,F,Hyderabad,"Books,Home & Kitchen",low,2025-10-21,mobile
+413,fashionista,30,F,Mumbai,"Clothing,Sports & Fitness",high,2026-01-30,mobile
+414,tech_enthusiast,29,F,Ahmedabad,"Electronics,Books",high,2024-10-02,desktop
+415,tech_enthusiast,48,Other,Bangalore,"Electronics,Books",high,2025-04-16,tablet
+416,fitness_lover,19,F,Kolkata,"Sports & Fitness,Clothing",medium,2024-07-18,desktop
+417,bookworm,52,Other,Ahmedabad,"Books,Home & Kitchen",low,2024-08-18,desktop
+418,bookworm,40,M,Hyderabad,"Books,Home & Kitchen",low,2025-04-12,tablet
+419,tech_enthusiast,34,F,Kolkata,"Electronics,Books",high,2024-06-11,mobile
+420,fashionista,43,F,Chennai,"Clothing,Sports & Fitness",high,2026-01-24,tablet
+421,bookworm,25,Other,Pune,"Books,Home & Kitchen",low,2025-10-17,tablet
+422,fitness_lover,46,Other,Delhi,"Sports & Fitness,Clothing",medium,2025-09-03,mobile
+423,bookworm,43,F,Bangalore,"Books,Home & Kitchen",low,2025-01-19,tablet
+424,fitness_lover,27,Other,Ahmedabad,"Sports & Fitness,Clothing",medium,2026-01-13,tablet
+425,tech_enthusiast,43,M,Hyderabad,"Electronics,Books",high,2024-05-08,desktop
+426,bookworm,51,F,Bangalore,"Books,Home & Kitchen",low,2024-12-02,tablet
+427,fitness_lover,24,F,Kolkata,"Sports & Fitness,Clothing",medium,2024-07-01,desktop
+428,tech_enthusiast,21,M,Kolkata,"Electronics,Books",high,2024-08-23,desktop
+429,fitness_lover,28,F,Kolkata,"Sports & Fitness,Clothing",medium,2025-08-17,tablet
+430,home_chef,46,F,Ahmedabad,"Home & Kitchen,Books",medium,2025-03-25,tablet
+431,student,53,Other,Kolkata,"Books,Electronics,Clothing",low,2025-05-27,mobile
+432,fashionista,42,Other,Pune,"Clothing,Sports & Fitness",high,2025-02-06,desktop
+433,student,38,M,Kolkata,"Books,Electronics,Clothing",low,2026-02-02,desktop
+434,student,53,M,Hyderabad,"Books,Electronics,Clothing",low,2024-12-20,tablet
+435,fitness_lover,27,F,Chennai,"Sports & Fitness,Clothing",medium,2025-08-23,tablet
+436,fitness_lover,54,Other,Kolkata,"Sports & Fitness,Clothing",medium,2025-10-28,mobile
+437,fashionista,26,Other,Chennai,"Clothing,Sports & Fitness",high,2025-07-12,mobile
+438,home_chef,41,Other,Chennai,"Home & Kitchen,Books",medium,2024-06-02,mobile
+439,tech_enthusiast,52,F,Hyderabad,"Electronics,Books",high,2024-11-19,mobile
+440,home_chef,52,M,Mumbai,"Home & Kitchen,Books",medium,2024-08-31,mobile
+441,bookworm,53,F,Ahmedabad,"Books,Home & Kitchen",low,2024-05-20,mobile
+442,home_chef,35,F,Hyderabad,"Home & Kitchen,Books",medium,2025-05-29,tablet
+443,tech_enthusiast,49,M,Chennai,"Electronics,Books",high,2024-09-16,tablet
+444,home_chef,41,M,Bangalore,"Home & Kitchen,Books",medium,2025-01-14,mobile
+445,student,40,M,Pune,"Books,Electronics,Clothing",low,2024-10-26,mobile
+446,student,49,F,Mumbai,"Books,Electronics,Clothing",low,2026-03-08,desktop
+447,fashionista,54,M,Hyderabad,"Clothing,Sports & Fitness",high,2025-05-30,desktop
+448,student,29,Other,Ahmedabad,"Books,Electronics,Clothing",low,2025-10-31,tablet
+449,bookworm,30,M,Delhi,"Books,Home & Kitchen",low,2025-04-13,mobile
+450,home_chef,40,Other,Kolkata,"Home & Kitchen,Books",medium,2025-09-08,mobile
+451,home_chef,42,F,Chennai,"Home & Kitchen,Books",medium,2025-09-19,tablet
+452,student,52,F,Pune,"Books,Electronics,Clothing",low,2024-10-06,desktop
+453,tech_enthusiast,47,Other,Delhi,"Electronics,Books",high,2025-09-09,mobile
+454,bookworm,34,M,Mumbai,"Books,Home & Kitchen",low,2025-06-23,desktop
+455,fitness_lover,37,F,Hyderabad,"Sports & Fitness,Clothing",medium,2025-05-12,tablet
+456,home_chef,42,M,Kolkata,"Home & Kitchen,Books",medium,2024-05-17,desktop
+457,home_chef,39,M,Delhi,"Home & Kitchen,Books",medium,2024-11-26,desktop
+458,tech_enthusiast,30,Other,Kolkata,"Electronics,Books",high,2025-11-17,tablet
+459,student,36,F,Hyderabad,"Books,Electronics,Clothing",low,2024-06-26,mobile
+460,fitness_lover,53,M,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-10-12,desktop
+461,home_chef,29,Other,Hyderabad,"Home & Kitchen,Books",medium,2025-01-16,tablet
+462,fashionista,36,F,Chennai,"Clothing,Sports & Fitness",high,2025-07-07,tablet
+463,home_chef,29,M,Ahmedabad,"Home & Kitchen,Books",medium,2024-09-23,tablet
+464,fitness_lover,26,Other,Delhi,"Sports & Fitness,Clothing",medium,2026-01-13,tablet
+465,student,24,M,Bangalore,"Books,Electronics,Clothing",low,2025-09-30,desktop
+466,student,45,F,Delhi,"Books,Electronics,Clothing",low,2024-04-20,mobile
+467,home_chef,31,F,Delhi,"Home & Kitchen,Books",medium,2024-10-11,desktop
+468,student,48,F,Bangalore,"Books,Electronics,Clothing",low,2024-10-08,desktop
+469,bookworm,36,M,Ahmedabad,"Books,Home & Kitchen",low,2024-04-28,desktop
+470,home_chef,33,F,Kolkata,"Home & Kitchen,Books",medium,2026-03-14,tablet
+471,fitness_lover,22,M,Mumbai,"Sports & Fitness,Clothing",medium,2025-01-08,desktop
+472,home_chef,52,Other,Mumbai,"Home & Kitchen,Books",medium,2026-01-06,desktop
+473,tech_enthusiast,29,F,Bangalore,"Electronics,Books",high,2025-10-30,tablet
+474,student,42,Other,Pune,"Books,Electronics,Clothing",low,2025-02-27,desktop
+475,bookworm,38,F,Pune,"Books,Home & Kitchen",low,2025-12-25,tablet
+476,student,53,Other,Bangalore,"Books,Electronics,Clothing",low,2024-05-17,desktop
+477,tech_enthusiast,40,Other,Pune,"Electronics,Books",high,2024-09-22,mobile
+478,home_chef,33,M,Mumbai,"Home & Kitchen,Books",medium,2026-02-22,desktop
+479,bookworm,31,Other,Pune,"Books,Home & Kitchen",low,2024-09-19,desktop
+480,student,48,M,Ahmedabad,"Books,Electronics,Clothing",low,2025-03-28,mobile
+481,fitness_lover,22,Other,Delhi,"Sports & Fitness,Clothing",medium,2026-02-13,tablet
+482,bookworm,52,M,Chennai,"Books,Home & Kitchen",low,2025-08-18,mobile
+483,tech_enthusiast,40,M,Ahmedabad,"Electronics,Books",high,2024-07-13,tablet
+484,home_chef,46,M,Chennai,"Home & Kitchen,Books",medium,2026-01-31,desktop
+485,bookworm,28,Other,Chennai,"Books,Home & Kitchen",low,2026-01-19,mobile
+486,bookworm,35,F,Chennai,"Books,Home & Kitchen",low,2024-08-05,desktop
+487,fashionista,29,Other,Hyderabad,"Clothing,Sports & Fitness",high,2025-07-18,desktop
+488,student,26,Other,Chennai,"Books,Electronics,Clothing",low,2025-01-18,desktop
+489,fitness_lover,27,Other,Bangalore,"Sports & Fitness,Clothing",medium,2024-06-14,tablet
+490,bookworm,34,F,Mumbai,"Books,Home & Kitchen",low,2025-03-30,tablet
+491,home_chef,24,Other,Hyderabad,"Home & Kitchen,Books",medium,2025-01-15,desktop
+492,tech_enthusiast,30,F,Bangalore,"Electronics,Books",high,2024-09-13,desktop
+493,fitness_lover,26,M,Kolkata,"Sports & Fitness,Clothing",medium,2025-10-21,desktop
+494,student,44,Other,Pune,"Books,Electronics,Clothing",low,2025-01-15,tablet
+495,bookworm,19,F,Chennai,"Books,Home & Kitchen",low,2025-06-29,mobile
+496,fitness_lover,22,M,Ahmedabad,"Sports & Fitness,Clothing",medium,2025-03-03,mobile
+497,fashionista,46,M,Mumbai,"Clothing,Sports & Fitness",high,2025-06-16,desktop
+498,home_chef,54,Other,Mumbai,"Home & Kitchen,Books",medium,2026-01-02,mobile
+499,student,36,Other,Chennai,"Books,Electronics,Clothing",low,2024-11-12,mobile
+500,student,25,F,Kolkata,"Books,Electronics,Clothing",low,2026-03-02,mobile

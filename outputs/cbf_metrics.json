@@ -1,0 +1,8 @@
+{
+  "vocabulary_size": 500,
+  "matrix_shape": [
+    50,
+    500
+  ],
+  "diversity_score": 0.9078
+}

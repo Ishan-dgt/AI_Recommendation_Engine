@@ -1,0 +1,26 @@
+{
+  "lifts": {
+    "conversion_rate_lift_pct": -6.8,
+    "aov_lift_pct": 18.8,
+    "revenue_lift_pct": 10.7,
+    "ctr_lift_pct": -0.8
+  },
+  "statistical_tests": {
+    "conversion_p_value": 0.2172,
+    "revenue_p_value": 0.0,
+    "conversion_significant": false,
+    "revenue_significant": true
+  },
+  "group_a": {
+    "conversion_rate": 8.28,
+    "ctr": 47.79,
+    "aov": 419.9,
+    "total_revenue": 260757
+  },
+  "group_b": {
+    "conversion_rate": 7.72,
+    "ctr": 47.43,
+    "aov": 498.64,
+    "total_revenue": 288713
+  }
+}
